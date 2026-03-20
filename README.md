@@ -1,5 +1,7 @@
 # Vertex AI RAG Engine Extension for Gemini CLI
 
+Credits:- Mandeep Singh Bawa, Shlok Karpathak
+
 ## Overview
 The **Vertex AI RAG Engine Extension** allows the Gemini CLI to interact with the Google Cloud Vertex AI Retrieval-Augmented Generation (RAG) Engine. With this extension, you can manage document corpus, import files, and retrieve context for answering questions based on your uploaded documents.
 
