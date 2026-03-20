@@ -1,0 +1,32 @@
+{
+  "name": "vertex-ai-rag-extension",
+  "version": "1.0.0",
+  "description": "Vertex AI RAG Engine Extension for Gemini CLI",
+  "settings": [
+    {
+      "name": "Project ID",
+      "description": "Google Cloud Project ID to use for Vertex AI requests",
+      "envVar": "PROJECT_ID",
+      "sensitive": false
+    },
+    {
+      "name": "Location",
+      "description": "Google Cloud location/region (e.g., us-central1)",
+      "envVar": "LOCATION",
+      "sensitive": false
+    },
+    {
+      "name": "Enable Disruptive Actions",
+      "description": "Set to true to enable delete operations for files and corpus",
+      "envVar": "ENABLE_DISRUPTIVE_ACTIONS",
+      "sensitive": false
+    }
+  ],
+  "mcpServers": {
+    "ragServer": {
+      "command": "node",
+      "args": ["${extensionPath}${/}dist${/}index.js"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}
